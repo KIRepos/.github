@@ -1,18 +1,24 @@
-<!--- Provide a general summary of the issue in the Title above -->
-
-## Detailed Description
-<!--- Provide a detailed description of the change or addition you are proposing -->
-
-## Context
-<!--- Why is this change important to you? How would you use it? -->
-<!--- How can it benefit other users? -->
-
-## Possible Implementation
-<!--- Not obligatory, but suggest an idea for implementing addition or change -->
-
-## Your Environment
-<!--- Include as many relevant details about the environment you experienced the bug in -->
-* Version used:
-* Environment name and version (e.g. Chrome 131, Node.js 22):
-* Operating System and version (desktop or mobile):
-* Link to your project or a reproduction:
+name: Feature Request
+description: Suggest a new feature or an enhancement to existing functionality
+title: "[Feature Request] "
+body:
+  - type: textarea
+    attributes:
+      label: "Summary"
+      description: "Provide a general summary of the feature request"
+  - type: textarea
+    attributes:
+      label: "Detailed Description"
+      description: "Provide a detailed description of the change or addition you are proposing"
+  - type: textarea
+    attributes:
+      label: "Context"
+      description: "Explain why this change is important, how you would use it, and how it could benefit other users"
+  - type: textarea
+    attributes:
+      label: "Possible Implementation"
+      description: "If you have ideas about how this feature could be implemented, describe them here"
+  - type: textarea
+    attributes:
+      label: "Additional Information"
+      description: "Provide any additional information that might be relevant to this feature request"
