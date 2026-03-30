@@ -1,31 +1,41 @@
-<!--- Provide a general summary of the issue in the Title above -->
-
-## Description
-<!--- Provide a more detailed introduction to the issue itself, and why you consider it to be a bug -->
-
-## Expected Behavior
-<!--- Tell us what should happen -->
-
-## Current Behavior
-<!--- Tell us what happens instead -->
-
-## Possible Fix
-<!--- Not obligatory, but suggest a fix or reason for the bug -->
-
-## Steps to Reproduce
-<!--- Provide a link to a live example, or an unambiguous set of steps to -->
-<!--- reproduce this bug. Include code to reproduce, if relevant -->
-1.
-2.
-3.
-4.
-
-## Context
-<!--- How has this bug affected you? What were you trying to accomplish? -->
-
-## Your Environment
-<!--- Include as many relevant details about the environment you experienced the bug in -->
-* Version used:
-* Environment name and version (e.g. Chrome 131, Node.js 22):
-* Operating System and version (desktop or mobile):
-* Link to your project or a reproduction:
+name: Bug Report
+description: Report a bug in the software
+title: "[Bug] "
+type: bug
+body:
+  - type: textarea
+    attributes:
+      label: "Summary"
+      description: "Provide a general summary of the bug"
+  - type: textarea
+    attributes:
+      label: "Description"
+      description: "Provide a detailed description of the issue, and why you consider it to be a bug"
+  - type: textarea
+    attributes:
+      label: "Expected Behavior"
+      description: "Describe what you expected to happen when the bug occurred"
+  - type: textarea
+    attributes:
+      label: "Current Behavior"
+      description: "Describe what actually happens when the bug occurs, including any error messages or unexpected behavior"
+  - type: textarea
+    attributes:
+      label: "Possible Fix"
+      description: "If you have an idea of how to fix the bug, describe it here"
+  - type: textarea
+    attributes:
+      label: "Steps to Reproduce"
+      description: "Provide a clear set of steps to reproduce the bug, including any relevant code or links to a live example"
+  - type: textarea
+    attributes:
+      label: "Context"
+      description: "Explain how this bug affects you, what you were trying to accomplish, and any other relevant context"
+  - type: textarea
+    attributes:
+      label: "Your Environment"
+      description: "Include as many relevant details about the environment you experienced the bug in, such as version, OS, browser, or other relevant environment details"
+  - type: textarea
+    attributes:
+      label: "Additional Information"
+      description: "Provide any other information that may be relevant to the bug report that hasn't been covered in the other fields"
